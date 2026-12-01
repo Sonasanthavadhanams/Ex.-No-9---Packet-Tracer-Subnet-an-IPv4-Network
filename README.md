@@ -1,5 +1,5 @@
 # Ex. No: 9 - Packet Tracer: Subnet an IPv4 Network
-# Date: ___________
+# Date: 01.12.2026
 ________________________________________ <br>
 # Objective
 Design, configure, and verify an IPv4 subnetting scheme in Cisco Packet Tracer.<br>
@@ -20,7 +20,10 @@ ________________________________________
 •	Serial DCE/DTE cable for WAN link<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing CustomerRouter → LAN-A Switch → PC-A, CustomerRouter → LAN-B Switch → PC-B, and ISP side with Router, Switch, Workstation, Server, and Serial link.)<br>
+
+<img width="1351" height="602" alt="image" src="https://github.com/user-attachments/assets/3e726ddc-eaab-4452-841f-b00220c2f372" />
+
+<br>
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -94,8 +97,24 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
+
+  <img width="745" height="262" alt="image" src="https://github.com/user-attachments/assets/d8b4289e-097b-4ce0-9da0-4b3d6dfea959" />
+
 •	show ip route<br>
+
+<img width="818" height="437" alt="image" src="https://github.com/user-attachments/assets/b75a4c24-f7f5-4de8-bdf0-0ed251d76344" />
+
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/fb12a2a9-1286-4806-b4f1-56d63eb707dd" />
+
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d4e9473c-a1ff-4d90-b1b1-78eec2ed4e9d" />
+
+
+<img width="687" height="447" alt="image" src="https://github.com/user-attachments/assets/3fd92213-fe11-429d-adfb-131bf8d50c69" />
+
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
